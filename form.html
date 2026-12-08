@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+    <!-- Единая навигация -->
+    <header class="main-header">
+        <nav class="main-nav">
+            <a href="index.html" class="nav-link">Главная</a>
+            <a href="catalog.html" class="nav-link">Каталог</a>
+            <a href="about.html" class="nav-link">О нас</a>
+            <a href="form.html" class="nav-link">Контакты</a>
+        </nav>   
+    </header>
+    
+    
+    <main>
+        <h1>Оформить заказ</h1>
+        <form id="feedback-form" class="styled-form">
+        <!-- Text -->
+            <label>Ваше имя: <input type="text" name="customerName" required></label>
+        
+        <!-- Number -->
+            <label>Количество упаковок: <input type="number" name="quantity" min="1" max="10" required></label>
+        
+        <!-- Radio (Кружочки) -->
+            <fieldset>
+                <legend>Доставка:</legend>
+                <label><input type="radio" name="delivery" value="pickup" required> Самовывоз</label>
+                <label><input type="radio" name="delivery" value="courier" required> Курьером</label>
+            </fieldset>
+
+            <button type="submit" class="btn-submit">Отправить</button>
+            <p id="form-status"></p>
+        </form>
+    </main>
+    <script src="js/form.js"></script>
+
+</body>
+</html>

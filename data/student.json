@@ -1,0 +1,26 @@
+{
+  "program": {
+    "name": "Аналитика в экономике",
+    "description": "Программа направлена на подготовку специалистов в ",
+    "link": "https://spb.hse.ru/ba/economicdata/?ysclid=mx1o6973x3605191809"
+  },
+  "student": {
+    "name": "Метелла Диана Дмитриевна",
+    "email": "ddmetella@edu.hse.ru",
+    "photo": "MetellaDD.JPG",
+    "test1": "https://nutellka-16.github.io/PriutAnimal/index.html",
+    "test2": ""
+  },
+  "manager": {
+    "name": "Алексеева Татьяна Анатольевна",
+    "email": "talekseeva@hse.ru",
+    "photo": "AlekseevaTA.jpeg",
+    "link": "https://www.hse.ru/org/persons/38335757/"
+  },
+  "program_manager": {
+    "name": "Александрова Оксана Владимировна",
+    "email": "oaleksandrova@hse.ru",
+    "photo": "AleksandrovaOV.jpeg",
+    "link": "https://www.hse.ru/org/persons/95632352"
+  }
+}
