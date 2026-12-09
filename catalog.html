@@ -18,8 +18,16 @@
     </header>
 
     <main>
-        <h1>Наш каталог товаров</h1>
+        <h1>Каталог товаров для питомцев</h1>
+    
+        <!-- Сюда JS будет выводить карточки -->
         <div id="catalog-container" class="grid-container"></div>
+
+        <!-- Блок корзины (в конце страницы) -->
+        <div class="cart-summary">
+            <h3>В корзине: <span id="cart-total-items">0</span> шт. на сумму: <span id="cart-total-price">0</span> ₽</h3>
+            <a href="form.html" class="btn-checkout">Оформить заказ</a>
+        </div>
     </main>
     <script src="js/main.js"></script>
 </body>
